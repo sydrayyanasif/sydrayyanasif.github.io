@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>Syed Rayyan Ali — AI Software Engineer</title
+  ><meta
+    name="description"
+    content="Syed Rayyan Ali, AI software engineer at Accenture. Live experiments in retrieval, language model evaluation and computer vision."
+  /><link rel="stylesheet" href="/style.css" />
+  <nav>
+    <div class="wrap bar">
+      <a class="logo" href="#home"><b>RA</b> Rayyan Ali</a>
+      <div class="links">
+        <a href="#work">Projects</a><a href="#writing">Writing</a
+        ><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </div>
+      <a class="cv" href="/Syed-Rayyan-Ali-CV.pdf" download>CV ↓</a>
+    </div>
+  </nav>
+  <main class="wrap" id="home">
+    <header>
+      <div>
+        <small>AI software engineer &nbsp; / &nbsp; India</small>
+        <h1>Syed<br />Rayyan Ali<span>.</span></h1>
+        <p>
+          I build AI agents and document retrieval systems at Accenture. My
+          experiments explore how to tell when a model has found the right
+          evidence.
+        </p>
+        <div class="actions">
+          <a class="primary" href="#work">Explore projects ↓</a
+          ><a href="https://github.com/sydrayyanasif">GitHub ↗</a
+          ><a href="https://www.linkedin.com/in/syed-rayyan-ali-a36387226/"
+            >LinkedIn ↗</a
+          >
+        </div>
+      </div>
+      <figure>
+        <div class="fighead">
+          <small>Experiment 01</small><span>HaluEval / QA</span>
+        </div>
+        <h2>Can length give away a hallucination?</h2>
+        <svg
+          viewBox="0 0 440 184"
+          role="img"
+          aria-label="Comparison of F1 scores at threshold 0.5"
+        >
+          <g fill="currentColor" font-size="14">
+            <text y="20">Evidence overlap</text>
+            <text x="432" text-anchor="end" y="20">0.391</text>
+            <text y="84">Length only</text>
+            <text x="432" text-anchor="end" y="84">0.942</text>
+            <text y="148">Combined classifier</text>
+            <text x="432" text-anchor="end" y="148">0.989</text>
+          </g>
+          <path
+            d="M0 37H432 M0 101H432 M0 165H432"
+            stroke="#303e49"
+            stroke-width="11"
+          />
+          <path d="M0 37H169" stroke="#83a1b8" stroke-width="11" />
+          <path d="M0 101H407" stroke="#b8adff" stroke-width="11" />
+          <path d="M0 165H427" stroke="#72edd0" stroke-width="11" />
+        </svg>
+        <figcaption>
+          F1 score &nbsp; · &nbsp; 4,000 held-out answers &nbsp; · &nbsp;
+          threshold 0.5
+        </figcaption>
+        <a href="/llm-evaluation-lab/">Try the experiment ↗</a>
+      </figure>
+    </header>
+    <section id="work">
+      <small>01 / Selected projects</small>
+      <h2>Explore the experiments</h2>
+      <div class="filters">
+        <button aria-pressed="true">All</button
+        ><button aria-pressed="false">Language models</button
+        ><button aria-pressed="false">Retrieval</button
+        ><button aria-pressed="false">Data engineering</button
+        ><button aria-pressed="false">Vision</button>
+      </div>
+      <div class="grid">
+        <article data-field="Language models">
+          <div class="preview">
+            <button
+              class="play"
+              data-video="llm-evaluation-lab"
+              aria-label="Play LLM Evaluation Lab walkthrough"
+            >
+              <img
+                src="media/llm-evaluation-lab.png"
+                alt="LLM Evaluation Lab dashboard"
+                loading="lazy"
+              /><b>▶ &nbsp; 0:13</b>
+            </button>
+          </div>
+          <div class="pad">
+            <small>Language models</small>
+            <h3>LLM Evaluation Lab</h3>
+            <p>
+              Can answer length give away a hallucination? Compare three
+              detectors on 4,000 held-out HaluEval answers.
+            </p>
+            <div class="stack">Python · scikit-learn · HaluEval</div>
+            <div class="actions">
+              <a href="/llm-evaluation-lab/">Live demo ↗</a
+              ><a href="https://github.com/sydrayyanasif/llm-evaluation-lab"
+                >Source code ↗</a
+              >
+            </div>
+          </div>
+        </article>
+        <article data-field="Retrieval">
+          <div class="preview">
+            <button
+              class="play"
+              data-video="graph-rag-intelligence"
+              aria-label="Play Graph RAG Intelligence walkthrough"
+            >
+              <img
+                src="media/graph-rag-intelligence.png"
+                alt="Graph RAG Intelligence dashboard"
+                loading="lazy"
+              /><b>▶ &nbsp; 0:13</b>
+            </button>
+          </div>
+          <div class="pad">
+            <small>Retrieval</small>
+            <h3>Graph RAG Intelligence</h3>
+            <p>
+              Follow links between fictional documents to see when a second
+              passage changes the answer.
+            </p>
+            <div class="stack">Python · TF-IDF · Ollama</div>
+            <div class="actions">
+              <a href="/graph-rag-intelligence/">Live demo ↗</a
+              ><a href="https://github.com/sydrayyanasif/graph-rag-intelligence"
+                >Source code ↗</a
+              >
+            </div>
+          </div>
+        </article>
+        <article data-field="Data engineering">
+          <div class="preview">
+            <button
+              class="play"
+              data-video="streaming-ml-platform"
+              aria-label="Play Streaming ML Platform walkthrough"
+            >
+              <img
+                src="media/streaming-ml-platform.png"
+                alt="Streaming ML Platform dashboard"
+                loading="lazy"
+              /><b>▶ &nbsp; 0:13</b>
+            </button>
+          </div>
+          <div class="pad">
+            <small>Data engineering</small>
+            <h3>Streaming ML Platform</h3>
+            <p>
+              Replay 46,543 taxi trips in batches and watch prediction errors
+              change as the model learns.
+            </p>
+            <div class="stack">Python · SQLite · scikit-learn</div>
+            <div class="actions">
+              <a href="/streaming-ml-platform/">Live demo ↗</a
+              ><a href="https://github.com/sydrayyanasif/streaming-ml-platform"
+                >Source code ↗</a
+              >
+            </div>
+          </div>
+        </article>
+        <article data-field="Retrieval">
+          <div class="preview">
+            <div class="local">
+              <span>⌕</span>LocalMind<small>Research on your own device</small>
+            </div>
+          </div>
+          <div class="pad">
+            <small>Retrieval</small>
+            <h3>LocalMind</h3>
+            <p>
+              Explore documents locally with Ollama in a browser workspace.
+              Includes a desktop interface for Windows.
+            </p>
+            <div class="stack">Python · Ollama · Tk</div>
+            <div class="actions">
+              <a href="https://github.com/sydrayyanasif/LocalMind"
+                >Source code ↗</a
+              >
+            </div>
+          </div>
+        </article>
+        <article data-field="Vision">
+          <div class="preview">
+            <button
+              class="play"
+              data-video="neural-image-restoration"
+              aria-label="Play Neural Image Restoration walkthrough"
+            >
+              <img
+                src="media/neural-image-restoration.png"
+                alt="Neural Image Restoration dashboard"
+                loading="lazy"
+              /><b>▶ &nbsp; 0:13</b>
+            </button>
+          </div>
+          <div class="pad">
+            <small>Vision</small>
+            <h3>Neural Image Restoration</h3>
+            <p>
+              Compare two neural networks against a bicubic baseline on
+              grayscale crops or try an image of your own.
+            </p>
+            <div class="stack">PyTorch · ONNX · WebAssembly</div>
+            <div class="actions">
+              <a href="/neural-image-restoration/">Live demo ↗</a
+              ><a
+                href="https://github.com/sydrayyanasif/neural-image-restoration"
+                >Source code ↗</a
+              >
+            </div>
+          </div>
+        </article>
+        <article data-field="Vision">
+          <div class="preview">
+            <button
+              class="play"
+              data-video="medvision-segmentation"
+              aria-label="Play MedVision Segmentation walkthrough"
+            >
+              <img
+                src="media/medvision-segmentation.png"
+                alt="MedVision Segmentation dashboard"
+                loading="lazy"
+              /><b>▶ &nbsp; 0:13</b>
+            </button>
+          </div>
+          <div class="pad">
+            <small>Vision</small>
+            <h3>MedVision Segmentation</h3>
+            <p>
+              Change the mask threshold and inspect where two U-Net variants
+              disagree on synthetic shapes. Educational use only.
+            </p>
+            <div class="stack">PyTorch · U-Net · ONNX</div>
+            <div class="actions">
+              <a href="/medvision-segmentation/">Live demo ↗</a
+              ><a href="https://github.com/sydrayyanasif/medvision-segmentation"
+                >Source code ↗</a
+              >
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="writing">
+      <small>02 / Field notes</small>
+      <h2>What the baselines revealed</h2>
+      <a class="entry" href="/answer-length.html"
+        ><div>
+          <small>LLM evaluation</small>
+          <h3>Why a 0.989 F1 score made me suspicious</h3>
+        </div>
+        <span>Read ↗</span></a
+      ><a class="entry" href="/restoration.html"
+        ><div>
+          <small>Computer vision</small>
+          <h3>When bicubic interpolation beat my neural networks</h3>
+        </div>
+        <span>Read ↗</span></a
+      >
+    </section>
+    <section id="experience">
+      <small>03 / Background</small>
+      <h2>Experience & education</h2>
+      <div class="job">
+        <time>Jul 2026 – Present</time>
+        <div>
+          <small>Accenture</small>
+          <h3>Associate Software Engineer</h3>
+          <p>
+            I work on AI agents for software development and build document
+            assistants with Python and LangChain.
+          </p>
+        </div>
+      </div>
+      <div class="job">
+        <time>Jan – Jun 2026</time>
+        <div>
+          <small>Innodata</small>
+          <h3>Analyst, AI/LLM Practice</h3>
+          <p>
+            I evaluated model answers for accuracy and safety, reviewed
+            generated code and wrote Python tools to prepare training data.
+          </p>
+        </div>
+      </div>
+      <div class="job">
+        <time>Dec 2025 – Jan 2026</time>
+        <div>
+          <small>Upskill Campus</small>
+          <h3>Python Intern</h3>
+          <p>
+            I automated data collection and built a job listing scraper with CSV
+            export.
+          </p>
+        </div>
+      </div>
+      <div class="job">
+        <time>2024 – 2026</time>
+        <div>
+          <small>Aligarh Muslim University</small>
+          <h3>Master of Computer Applications</h3>
+          <p>
+            First Division with Distinction · 8.042/10. My dissertation was a
+            housing search and booking platform.
+          </p>
+        </div>
+      </div>
+      <div class="job">
+        <time>2021 – 2023</time>
+        <div>
+          <small>Aligarh Muslim University</small>
+          <h3>BSc (Honours) in Physics</h3>
+          <p>
+            First Division · 7.271/10. I studied optics, statistics, linear
+            algebra and computational methods.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <small>04 / Contact</small>
+      <h2>Get in touch</h2>
+      <p>
+        I’m interested in collaborating on retrieval, model evaluation and
+        applied computer vision. Reach me on LinkedIn or explore the code on
+        GitHub.
+      </p>
+      <div class="actions">
+        <a
+          class="primary"
+          href="https://www.linkedin.com/in/syed-rayyan-ali-a36387226/"
+          >LinkedIn ↗</a
+        ><a href="https://github.com/sydrayyanasif">GitHub ↗</a
+        ><a href="/Syed-Rayyan-Ali-CV.pdf" download>Download CV ↓</a>
+      </div>
+    </section>
+  </main>
+  <dialog>
+    <form method="dialog"><button>Close ✕</button></form>
+    <video
+      controls
+      muted
+      playsinline
+      aria-label="Silent walkthrough of the project controls"
+    ></video>
+  </dialog>
+  <script>
+    const buttons = document.querySelectorAll(".filters button");
+    buttons.forEach(
+      (b) =>
+        (b.onclick = () => {
+          buttons.forEach((t) => t.setAttribute("aria-pressed", t === b));
+          document
+            .querySelectorAll("article")
+            .forEach(
+              (a) =>
+                (a.hidden =
+                  b.textContent !== "All" && a.dataset.field !== b.textContent),
+            );
+        }),
+    );
+    const dialog = document.querySelector("dialog"),
+      video = dialog.querySelector("video");
+    document.querySelectorAll(".play").forEach(
+      (b) =>
+        (b.onclick = () => {
+          video.src = "media/" + b.dataset.video + ".mp4";
+          dialog.showModal();
+          video.play();
+        }),
+    );
+    dialog.onclose = () => video.pause();
+  </script>
+</html>

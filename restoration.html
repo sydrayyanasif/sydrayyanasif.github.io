@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>
+    When bicubic interpolation beat my neural networks · Syed Rayyan Ali</title
+  ><link rel="stylesheet" href="/style.css" />
+  <main class="note">
+    <a href="/#writing">← Rayyan Ali / Writing</a>
+    <h1>When bicubic interpolation beat my neural networks</h1>
+    <p>
+      For a 2× image restoration task, I trained two small convolutional
+      networks. On the held-out crops, the strongest result came from the
+      interpolation step both models started with.
+    </p>
+    <h2>Testing on different source images</h2>
+    <p>
+      I drew 160 grayscale crops from four training images in scikit-image and
+      32 test crops from two different images. Each 64 × 64 patch was
+      downsampled with antialiasing, then resized to the original dimensions
+      with bicubic interpolation.
+    </p>
+    <p>
+      The direct network learned to predict the whole high-resolution target.
+      The residual network learned a correction to the interpolated input. Each
+      trained for six epochs on CPU with an absolute-error objective.
+    </p>
+    <img
+      src="media/neural-image-restoration.png"
+      alt="Comparison of bicubic and learned reconstructions"
+    />
+    <h2>How much is 0.005 dB worth?</h2>
+    <p>
+      Bicubic interpolation scored 40.108 dB mean PSNR. The residual network
+      reached 40.103 dB. Both rounded to 0.9554 SSIM. The direct model scored
+      28.313 dB and 0.8435 SSIM.
+    </p>
+    <p>
+      With just two test images and overlapping crops, the tiny difference
+      between interpolation and the residual network is weak evidence. For this
+      workload I would keep bicubic interpolation because the extra computation
+      produced no measured improvement.
+    </p>
+    <p>
+      A follow-up experiment would use more source images, multiple training
+      seeds and per-image results. The browser demo lets you compare the outputs
+      on new images, but an uploaded image has no ground truth for scoring.
+    </p>
+    <div class="actions">
+      <a href="/neural-image-restoration/">Open experiment ↗</a
+      ><a href="https://github.com/sydrayyanasif/neural-image-restoration"
+        >Inspect code ↗</a
+      >
+    </div>
+  </main>
+</html>

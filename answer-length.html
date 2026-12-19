@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Why a 0.989 F1 score made me suspicious · Syed Rayyan Ali</title
+  ><link rel="stylesheet" href="/style.css" />
+  <main class="note">
+    <a href="/#writing">← Rayyan Ali / Writing</a>
+    <h1>Why a 0.989 F1 score made me suspicious</h1>
+    <p>
+      Can you identify a hallucination without reading the evidence? In this
+      sample, a model that saw only the number of unique words in an answer came
+      surprisingly close.
+    </p>
+    <h2>The comparison</h2>
+    <p>
+      I used the question-answering split of
+      <a href="https://github.com/RUCAIBox/HaluEval">HaluEval</a>. Each question
+      comes with supporting text, a correct answer and a hallucinated answer.
+      Grouping by question before splitting kept the two answers together. The
+      held-out set contained 4,000 answers.
+    </p>
+    <p>
+      At a threshold of 0.5, a classifier using evidence overlap, matching
+      numbers, answer length, exact matches and TF-IDF similarity scored 0.989
+      F1 on the hallucination class. Simple token overlap alone scored 0.391.
+      That large gap prompted a closer look at the features.
+    </p>
+    <img
+      src="media/llm-evaluation-lab.png"
+      alt="HaluEval dashboard showing the combined classifier"
+    />
+    <h2>A control that never reads the passage</h2>
+    <p>
+      Correct answers averaged 2.23 unique tokens. The hallucinated answers
+      averaged 10.65. Logistic regression with only that one feature reached
+      0.942 F1. An answer could look suspicious just because it contained more
+      detail.
+    </p>
+    <p>
+      That does not tell us how often the combined classifier relies on length.
+      To measure that, I would retrain it without the length feature and
+      evaluate both models on answers matched by length. I would also hold out
+      entire source documents to test generalisation.
+    </p>
+    <p>
+      Try selecting “Length only” in the demo and move the threshold. Watch
+      which errors increase as the detector becomes more conservative.
+    </p>
+    <div class="actions">
+      <a href="/llm-evaluation-lab/">Open experiment ↗</a
+      ><a href="https://github.com/sydrayyanasif/llm-evaluation-lab"
+        >Inspect code ↗</a
+      >
+    </div>
+  </main>
+</html>
