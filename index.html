@@ -174,19 +174,22 @@
         </article>
         <article data-field="Retrieval">
           <div class="preview">
-            <div class="local">
-              <span>⌕</span>LocalMind<small>Research on your own device</small>
-            </div>
+            <a class="play" href="/media/localmind-citation.png" aria-label="View the full LocalMind citation screenshot">
+              <img src="/media/localmind-citation.png" alt="LocalMind links a library loan answer to a highlighted passage in a sample PDF" loading="lazy">
+              <b>View citation example ↗</b>
+            </a>
           </div>
           <div class="pad">
             <small>Retrieval</small>
-            <h3>LocalMind</h3>
+            <h3 id="localmind">LocalMind 2.0</h3>
             <p>
-              Explore documents locally with Ollama in a browser workspace.
-              Includes a desktop interface for Windows.
+              Search PDFs and Office files, compare two sources and open citations
+              to check the original wording. Search works offline. Use Ollama for
+              local answers or opt into Groq for cloud generation.
             </p>
-            <div class="stack">Python · Ollama · Tk</div>
+            <div class="stack">Python · BM25 · MiniLM · SQLite</div>
             <div class="actions">
+              <a href="https://github.com/sydrayyanasif/LocalMind#first-use-on-a-new-computer">Local setup ↗</a>
               <a href="https://github.com/sydrayyanasif/LocalMind"
                 >Source code ↗</a
               >
@@ -376,7 +379,7 @@
     );
     const dialog = document.querySelector("dialog"),
       video = dialog.querySelector("video");
-    document.querySelectorAll(".play").forEach(
+    document.querySelectorAll("button[data-video]").forEach(
       (b) =>
         (b.onclick = () => {
           video.src = "media/" + b.dataset.video + ".mp4";
