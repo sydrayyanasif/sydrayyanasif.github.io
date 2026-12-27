@@ -179,11 +179,11 @@
           <div class="preview">
             <button
               class="play"
-              data-video="localmind"
+              data-video="localmind" data-src="media/localmind.mp4?v=3.0"
               aria-label="Play LocalMind 3.0 walkthrough"
             >
               <img
-                src="media/localmind.png"
+                src="media/localmind.png?v=3.0"
                 alt="LocalMind compares 21-day and 14-day loans with highlighted passages from two PDFs"
                 loading="lazy"
               /><b>▶ &nbsp; 0:13</b>
@@ -200,7 +200,7 @@
             <div class="stack">Python · BM25 · MiniLM · SQLite</div>
             <div class="actions">
               <a href="/LocalMind/benchmark.html">Study ↗</a>
-              <a href="/LocalMind/">Live demo ↗</a>
+              <a href="/LocalMind/?v=3.0">Live demo ↗</a>
               <a href="https://github.com/sydrayyanasif/LocalMind"
                 >Source code ↗</a
               >
@@ -396,7 +396,7 @@
     document.querySelectorAll("button[data-video]").forEach(
       (b) =>
         (b.onclick = () => {
-          video.src = "media/" + b.dataset.video + ".mp4";
+          video.src = b.dataset.src || "media/" + b.dataset.video + ".mp4";
           dialog.showModal();
           video.play();
         }),
