@@ -1,0 +1,32 @@
+{
+  "llm-evaluation-lab": {
+    "revision": "f5c021e21e225b1f68bfe02a8d60e7e3b81b0d59",
+    "source": "https://github.com/sydrayyanasif/llm-evaluation-lab/blob/f5c021e21e225b1f68bfe02a8d60e7e3b81b0d59/docs/benchmark.csv",
+    "sha256": "c827567fbed9a5a23a18626bd6e36a54b0d3135abe22a97f48fb9ff1ca4edc1b"
+  },
+  "graph-rag-intelligence": {
+    "revision": "0bc53cc046fb2ab7297a22e43ed50853d67d803e",
+    "source": "https://github.com/sydrayyanasif/graph-rag-intelligence/blob/0bc53cc046fb2ab7297a22e43ed50853d67d803e/docs/benchmark.csv",
+    "sha256": "a5d273a1ced0cd6a84d8af37fe167c01fb03971f9d36a3853bc5878bff5caec5"
+  },
+  "streaming-ml-platform": {
+    "revision": "841dd383cd54d843cd80dac9e14dfc4f6a88a835",
+    "source": "https://github.com/sydrayyanasif/streaming-ml-platform/blob/841dd383cd54d843cd80dac9e14dfc4f6a88a835/docs/benchmark.csv",
+    "sha256": "004a215bb0c903eca3a874ca0379810ae2161f3b0daeec27278dfaa3799bc747"
+  },
+  "LocalMind": {
+    "revision": "f453c61dc86a04f29729275ad00ca6d3b51b893f",
+    "source": "https://github.com/sydrayyanasif/LocalMind/blob/f453c61dc86a04f29729275ad00ca6d3b51b893f/benchmark.csv",
+    "sha256": "099c42229297c9fe70ceeac37258adafe2eba6da1ac01f6370ae4ef6665492a0"
+  },
+  "neural-image-restoration": {
+    "revision": "9b85c92420fd6fc524d6de26573e08427ef1d3cb",
+    "source": "https://github.com/sydrayyanasif/neural-image-restoration/blob/9b85c92420fd6fc524d6de26573e08427ef1d3cb/docs/benchmark.csv",
+    "sha256": "93dead279e101bc7e71d56b110bf3c953e0b7dc5d45232c5850b5155743aa89d"
+  },
+  "medvision-segmentation": {
+    "revision": "f01455c03e823effe24bfb6712c9807bf272e4ca",
+    "source": "https://github.com/sydrayyanasif/medvision-segmentation/blob/f01455c03e823effe24bfb6712c9807bf272e4ca/docs/benchmark.csv",
+    "sha256": "a11f7f13d318369e3a19d76dd299df09cd48b66c4eecfda43b78c5f84d10af32"
+  }
+}

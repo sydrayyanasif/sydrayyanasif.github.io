@@ -16,3 +16,4 @@ jobs:
         with:
           node-version: 22
       - run: python -m unittest discover -s tests
+      - run: python research/verify.py

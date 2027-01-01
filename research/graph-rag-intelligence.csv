@@ -1,0 +1,16 @@
+package,method,dependencies,hits,recall
+requests,word,4,0,0.000000
+requests,hybrid,4,0,0.000000
+requests,graph,4,3,0.750000
+pandas,word,2,0,0.000000
+pandas,hybrid,2,0,0.000000
+pandas,graph,2,2,1.000000
+python-dateutil,word,1,0,0.000000
+python-dateutil,hybrid,1,0,0.000000
+python-dateutil,graph,1,1,1.000000
+scipy,word,1,0,0.000000
+scipy,hybrid,1,0,0.000000
+scipy,graph,1,1,1.000000
+scikit-learn,word,3,0,0.000000
+scikit-learn,hybrid,3,0,0.000000
+scikit-learn,graph,3,3,1.000000
