@@ -386,3 +386,8 @@ video {
   object-fit: contain;
   object-position: top;
 }
+
+#applications .entry { display: block; }
+#applications .entry p { max-width: 65ch; }
+dialog #video-title { font-size: 1.25rem; margin: 1rem; }
+dialog #video-fallback { padding: 0 1rem; }

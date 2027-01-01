@@ -273,6 +273,25 @@
         </article>
       </div>
     </section>
+    <section id="applications">
+      <small>Applications</small>
+      <h2>More working projects</h2>
+      <div class="entry">
+        <div><small>Full-stack development</small><h3>HomeawayHome</h3></div>
+        <p>Housing search and booking with a transactional backend. The public preview uses sample data. Run the server locally for real booking tests.</p>
+        <div class="actions"><a href="/HomeawayHome/">Sample demo ↗</a><a href="https://github.com/sydrayyanasif/HomeawayHome">Source code ↗</a></div>
+      </div>
+      <div class="entry">
+        <div><small>Education technology</small><h3>Licentix</h3></div>
+        <p>A licensing interface with validation and a local preview of the application form.</p>
+        <div class="actions"><a href="/licentix/">Preview ↗</a><a href="https://github.com/sydrayyanasif/licentix">Source code ↗</a></div>
+      </div>
+      <div class="entry">
+        <div><small>Frontend design</small><h3>Appointment form study</h3></div>
+        <p>A responsive form with fictional appointment slots. The preview does not send bookings.</p>
+        <div class="actions"><a href="/project02/">Sample demo ↗</a><a href="https://github.com/sydrayyanasif/project02">Source code ↗</a></div>
+      </div>
+    </section>
     <section id="writing">
       <small>02 / Field notes</small>
       <h2>What the baselines revealed</h2>
@@ -367,8 +386,10 @@
       </div>
     </section>
   </main>
-  <dialog>
+  <dialog aria-labelledby="video-title">
+    <h2 id="video-title">Project walkthrough</h2>
     <form method="dialog"><button>Close ✕</button></form>
+    <p id="video-fallback" hidden>Video unavailable. Open the project demo using the link on its project card.</p>
     <video
       controls
       muted
@@ -396,11 +417,14 @@
     document.querySelectorAll("button[data-video]").forEach(
       (b) =>
         (b.onclick = () => {
+          document.getElementById("video-title").textContent = b.dataset.video.replaceAll("-", " ") + " walkthrough";
+          document.getElementById("video-fallback").hidden = true;
           video.src = b.dataset.src || "media/" + b.dataset.video + ".mp4";
           dialog.showModal();
-          video.play();
+          video.play().catch(() => { document.getElementById("video-fallback").hidden = false; });
         }),
     );
-    dialog.onclose = () => video.pause();
+    video.onerror = () => { document.getElementById("video-fallback").hidden = false; };
+    dialog.onclose = () => { video.pause(); video.removeAttribute("src"); video.load(); };
   </script>
 </html>
