@@ -23,6 +23,10 @@ class Page(HTMLParser):
 
 
 class PortfolioTests(unittest.TestCase):
+    def test_public_cv(self):
+        self.assertTrue((ROOT / 'Syed-Rayyan-Ali-CV.pdf').read_bytes().startswith(b'%PDF-'))
+        self.assertTrue((ROOT / 'tools/build_cv.py').is_file())
+
     def test_local_assets_and_anchors(self):
         source = (ROOT / 'index.html').read_text(encoding='utf-8')
         page = Page()

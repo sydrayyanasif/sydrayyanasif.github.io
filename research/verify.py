@@ -26,6 +26,7 @@ assert f"{float(row(llm, group='Matched', detector='length_only')['AUC']):.3f}" 
 streaming = 'streaming-ml-platform'
 assert f"{float(row(streaming, policy='Every 4000')['MAE']):.2f}" == '2.04'
 assert f"{float(row(streaming, policy='Every 250')['MAE']):.2f}" == '1.71'
+assert f"{float(row(streaming, policy='Frozen')['MAE']):.2f}" == '12.42'
 for method, expected in [('Hybrid', 11), ('Keyword', 2)]:
     matches = [r for r in tables['LocalMind'] if r['method'] == method and r['group'] == 'Paraphrase']
     assert len(matches) == 12
